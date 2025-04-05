@@ -1,3 +1,5 @@
+**Authors:** Colette Woods
+
 Welcome to Team Iron's Spring 2025 TasteBuddies wiki!
 
 TasteBuddies  analyzes tastes to personalize restaurant and dish recommendations for
