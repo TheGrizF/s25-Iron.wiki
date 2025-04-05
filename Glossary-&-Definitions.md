@@ -1,3 +1,5 @@
+**Authors:** Colette Woods
+
 ### Crowdsourced Data
 User-generated data on restaurant wait times, dish availability, and quality, 
 and other topics of interest.
