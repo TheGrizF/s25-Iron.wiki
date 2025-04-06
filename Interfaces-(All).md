@@ -3,6 +3,9 @@
 ### Interface: [Welcome Page](../wiki/Interface:-Welcome-page)
 Initial landing page and entry point for users, displays the TasteBuddies logo, a login form, and a link to create a new account.
 
+### Interface: [Registration Page](../wiki/Interface:-Registration-page)
+Account creation page that collects the users information and beings the process of setting up a new taste profile for the user.
+
 ### Interface: [Profile Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Profile-Page)
 Information about the primary user such as name, email, reviews made, and dishes saved.
 
