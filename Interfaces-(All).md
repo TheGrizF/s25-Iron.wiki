@@ -1,4 +1,7 @@
-**Authors:** Colette Woods
+**Authors:** Colette Woods, Grant Fitch
+
+### Interface: [Welcome Page](Interface:-Welcome-page)
+Initial landing page and entry point for users, displays the TasteBuddies logo, a login form, and a link to create a new account.
 
 ### Interface: [Profile Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Profile-Page)
 Information about the primary user such as name, email, reviews made, and dishes saved.
