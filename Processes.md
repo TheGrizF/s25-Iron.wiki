@@ -1,5 +1,3 @@
-# Processes
-
 **Authors:** Grant Fitch
 
 ---
