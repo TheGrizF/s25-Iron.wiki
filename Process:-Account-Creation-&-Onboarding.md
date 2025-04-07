@@ -6,13 +6,13 @@ This process walks users through creating a new TasteBuddies account and setting
 ---
 
 ## Steps:
-1. Navigate to the [Welcome Page](../Interface:-Welcome-page).
+1. Navigate to the [Welcome Page](https://github.com/TheGrizF/s25-Iron/wiki//Interface:-Welcome-page).
 
 ![Welcome Screen](https://github.com/user-attachments/assets/0e0135d7-c5fd-421b-bdd8-2b3ed9efb92a)
 
 2. Select the link "Create One!" at the bottom to create a new account.
 
-3. Complete the [Registration Form](../Interface:-Registration-page) by entering:
+3. Complete the [Registration Form](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Registration-page) by entering:
   - First and Last name
   - Email Address
   - Password *(Note in the prototype this is non functional)*
@@ -28,7 +28,7 @@ This process walks users through creating a new TasteBuddies account and setting
 
 ![image](https://github.com/user-attachments/assets/146fbbf9-a7cb-4586-b192-52e44237720d)
 
-6. When a user has successfully created their account, the system will then direct them to the [Taste Profile Wizard](../Interface:-Taste-Profile-Wizard) where they can begin setting up their Taste Profile.  
+6. When a user has successfully created their account, the system will then direct them to the [Taste Profile Wizard](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Taste-Profile-Wizard) where they can begin setting up their Taste Profile.  
 
 ---
 
@@ -59,6 +59,6 @@ The Taste Profile Wizard is a multi-step process that can be saved and returned 
 
 ![image](https://github.com/user-attachments/assets/8c3892d7-b566-4e02-b8cc-8333c893254d)
 
-- Upon completion or early exit of the wizard, the user is directed to the [Profile Page](../Interface:Profile-Page).  The taste profile can be completed, viewed or edited at any time by clicking the "My Taste Profile" button located on this page.  
+- Upon completion or early exit of the wizard, the user is directed to the [Profile Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:Profile-Page).  The taste profile can be completed, viewed or edited at any time by clicking the "My Taste Profile" button located on this page.  
 
 ![image](https://github.com/user-attachments/assets/5a32d12d-e48e-4e21-93e5-33e94e7cf799)
