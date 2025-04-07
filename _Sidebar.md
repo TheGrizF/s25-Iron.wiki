@@ -24,6 +24,7 @@
 - [Welcome Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Welcome-page)
 - [Registration Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Registration-page)
 - [Profile Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Profile-Page)
+- [Taste Profile Wizard](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Taste-Profile-Wizard)
 - [Daily Dish Feed](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Daily-Dish-Feed)
 - [Restaurants Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Restaurants)
 - [Restaurant Detail](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Restaurant-Detail)
