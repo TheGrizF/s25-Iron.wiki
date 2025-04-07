@@ -1,5 +1,3 @@
-# Interface: Welcome Page
-
 **Authors:** Grant Fitch
 
 ## Purpose
