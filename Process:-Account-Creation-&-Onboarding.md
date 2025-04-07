@@ -1,4 +1,4 @@
-# Process: Account Creation
+# Process: Account Creation & Onboarding
 **Authors:** Grant Fitch
 
 This process walks users through creating a new TasteBuddies account and setting up a Taste Profile.  It also informs the user on how to view, complete, and edit their Taste Profile after the initial registration process.
