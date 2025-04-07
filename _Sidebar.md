@@ -1,13 +1,19 @@
 # Table of Contents
 **Authors:** Grant Fitch
 
+---
+
 ## General
 - [Home](Home)
 - [Glossary & Definitions](Glossary-&-Definitions)
 - [References](References)
 
+---
+
 ## Processes
 - [Process Overview](Processes)
+
+---
 
 ## Interfaces
 - [Interface Overview](Interfaces-(All))
@@ -24,6 +30,8 @@
 - [TasteBuds Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-TasteBuds)
 - [Group Dining Recommendation](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Group-Dining-Recommendation)
 - [Non-primary User Profile](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Non%E2%80%90primary-User-Profile)
+
+---
 
 ## Tasks - How to:
 - [Task Overview](https://github.com/TheGrizF/s25-Iron/wiki/Tasks)
