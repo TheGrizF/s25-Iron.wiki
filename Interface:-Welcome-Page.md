@@ -1,8 +1,11 @@
 **Authors:** Grant Fitch
 
-## Purpose
+---
 
+## Purpose
 The Welcome page is the first interface users encounter when accessing the TasteBuddies application.  It provides a simple layout for returning users to log in or new users to begin the account creation process.  
+
+---
 
 ## Layout
 
@@ -15,9 +18,13 @@ The Welcome page is the first interface users encounter when accessing the Taste
 
 ![image](https://github.com/user-attachments/assets/0e0135d7-c5fd-421b-bdd8-2b3ed9efb92a)
 
+---
+
 ## Navigation
 - A successful login will redirect the user to their Profile Page.
 - Clicking the "Create One!" link will redirect the user to the Registration Page.
+
+---
 
 ## Related Tasks
 - [How to log in](../wiki/How-to-log-in)
