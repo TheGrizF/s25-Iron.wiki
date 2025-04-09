@@ -56,5 +56,5 @@
 - [Post a Live Update](https://github.com/TheGrizF/s25-Iron/wiki/How-to-post-a-live-update)
 - [Search for Users](https://github.com/TheGrizF/s25-Iron/wiki/How-to-search-for-users)
 - [Follow Users](https://github.com/TheGrizF/s25-Iron/wiki/How-to-follow-other-users)
-- [Cycle Group Recommendations](https://github.com/TheGrizF/s25-Iron/wiki/How-to-cycle-through-group-recommended-restaurants)
 - [Create a Dining Group](https://github.com/TheGrizF/s25-Iron/wiki/How-to-create-a-dining-group)
+- [Cycle Group Recommendations](https://github.com/TheGrizF/s25-Iron/wiki/How-to-cycle-through-group-recommended-restaurants)
