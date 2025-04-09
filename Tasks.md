@@ -2,7 +2,7 @@
 **Authors:** Grant Fitch
 
 ### Task: [Create an Account](https://github.com/TheGrizF/s25-Iron/wiki/How-to-create-an-account)
-How to create a new TasteBuddies account using the Registration Page.
+How to create a new TasteBuddies account and Taste Profile using the Registration Page.
 
 ### Task: [Log In](https://github.com/TheGrizF/s25-Iron/wiki/How-to-log-in)
 How to log into an existing account through the Welcome Page login form.
