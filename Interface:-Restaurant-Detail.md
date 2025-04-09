@@ -4,4 +4,8 @@ The restaurant's name and compatability with your personal taste is shown here. 
 
 You will typically navigate here from a list of restaurants, the daily dish feed, or a dish detail page.
 
-![image](https://github.com/user-attachments/assets/fd3d1f18-b7e2-4c05-86ef-101c76b10d6e)
+
+<p align="center">
+<img src="https://github.com/user-attachments/assets/fd3d1f18-b7e2-4c05-86ef-101c76b10d6e" alt="Restaurant detail interface" width="200">
+<img src="https://github.com/user-attachments/assets/6d435614-5966-4c5e-ad06-4ee9437a1ced" alt = "Restaurant detail scroll down" width="200" style="padding-left: 60px; border: 2px solid #D3D3D3;">
+</p>
