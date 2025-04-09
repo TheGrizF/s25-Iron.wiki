@@ -1,1 +1,5 @@
-tbw
+The Restaurant Detail page is where details of a specific restaurant may be viewed. 
+
+The restaurant's name and compatability with your personal taste is shown here.  You may scroll down to view details of the restaurant replete with a short description, address, and telephone number. There is also an option to post an update or view the menu.
+
+You will typically navigate here from a list of restaurants, the daily dish feed, or a dish detail page.
