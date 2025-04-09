@@ -4,8 +4,10 @@
 
 ### Step 1 - Select "Create One!" from the login menu.
 
-![](https://imgur.com/gTi2ZrF)
+<img src="https://i.imgur.com/gTi2ZrF.png" width="400">
 
-### Step 2 - 
+### Step 2 - Fill out your account details
 
-![](https://imgur.com/d6JqkiE)
+<img src="https://i.imgur.com/d6JqkiE.png" width="400">
+
+WIP
