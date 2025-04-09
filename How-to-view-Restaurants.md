@@ -1,5 +1,3 @@
-In Progress
-
 **Author: Grant Fitch**
 
 This task details how to access and browse the personalized restaurant recommendations provided by TasteBuddies based on the individual taste profile.
