@@ -2,6 +2,8 @@ In Progress
 
 **Author: Grant Fitch**
 
+This task details how to access and browse the personalized restaurant recommendations provided by TasteBuddies based on the individual taste profile.
+
 ---
 - **Step 1:** Navigate to [Restaurants Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Restaurants) Through the Restaurants button on the navigation bar.
 
