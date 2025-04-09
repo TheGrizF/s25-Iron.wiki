@@ -6,8 +6,7 @@
 
 <img src="https://i.imgur.com/gTi2ZrF.png" width="400">
 
-### Step 2 - Fill out your account details
+### Step 2 - Fill out your account details and select a profile icon. 
 
-<img src="https://i.imgur.com/d6JqkiE.png" width="400">
+<img src="https://i.imgur.com/ZVVMuPC.png" width="400">
 
-WIP
