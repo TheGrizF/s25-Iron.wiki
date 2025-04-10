@@ -1,7 +1,8 @@
 **Authors:** Colette Woods
 
 ***
-
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e00d4d5c-228c-46a5-8699-949b2ba23f5f" alt="Dish detail interface" width="200">
 
 Welcome to Team Iron's Spring 2025 TasteBuddies wiki!
 
