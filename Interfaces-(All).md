@@ -1,4 +1,5 @@
 **Authors:** Colette Woods, Grant Fitch
+***
 
 ## Interface: [Welcome Page](../wiki/Interface:-Welcome-page)
 Initial landing page and entry point for users, displays the TasteBuddies logo, a login form, and a link to create a new account.
