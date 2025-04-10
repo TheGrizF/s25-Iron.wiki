@@ -25,8 +25,7 @@ Overall, it contains:
 This page can be navigated to from the [dishes list](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Dishes), the [Daily Dish Feed](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Daily-Dish-Feed), your [saved dishes](https://github.com/TheGrizF/s25-Iron/wiki/How-to-save-a-dish), a [restaurant's page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Restaurants), or the [restaurant's menu](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Restaurant-Menu).
 
 
-***
-**Images:**
+## Images:
 <p align="center">
 <img src="https://github.com/user-attachments/assets/faa4ca78-088d-480a-9ec3-df7ff895cfc5" alt="Dish detail interface" width="200">
 <img src="https://github.com/user-attachments/assets/1fa95f35-75fe-4a18-bc4b-341c427b02d8" alt = "Dish detail scrolled down" width="200" style="padding-left: 60px; border: 2px solid #D3D3D3;">
