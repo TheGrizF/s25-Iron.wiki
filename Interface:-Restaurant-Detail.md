@@ -3,9 +3,9 @@
 ***
 The Restaurant Detail page is where details of a specific restaurant may be viewed. 
 
-The restaurant's name and compatability with your personal taste is shown here.  You may scroll down to view details of the restaurant replete with a short description, address, and telephone number. There is also an option to post an update or view the menu.
+The restaurant's name and compatability with your personal taste is shown here.  You may scroll down to view details of the restaurant replete with opening hours, a short description, address, and telephone number. There is also an option to [post an update](https://github.com/TheGrizF/s25-Iron/wiki/How-to-post-a-live-update) or [view the menu](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Restaurant-Menu).
 
-You will typically navigate here from a list of restaurants, the daily dish feed, or a dish detail page.
+You will typically navigate here from a list of [restaurants](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Restaurants), the [Daily Dish](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Daily-Dish-Feed) feed, or a [dish detail](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Dish-Detail) page.
 
 
 ***
