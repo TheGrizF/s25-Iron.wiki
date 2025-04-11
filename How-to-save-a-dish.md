@@ -1,1 +1,2 @@
-![image](https://github.com/user-attachments/assets/2cd0bf6f-1a2d-4862-b076-1a5d601accdc)
+On the dishes page
+![image](https://github.com/user-attachments/assets/1c39e690-4cb9-496e-b7eb-1e52fc6fc088)
