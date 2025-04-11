@@ -4,9 +4,10 @@
 
 ### Step 1 - Navigate to the dishes page
 
-![image](https://github.com/user-attachments/assets/1c39e690-4cb9-496e-b7eb-1e52fc6fc088)
+![image](https://github.com/user-attachments/assets/efb59cba-ad50-4e20-9eb1-95df79f49321)
 
 
 ### Step 2 - Click the flag outline to save a dish
 
-![image](https://github.com/user-attachments/assets/23f5b308-f4b1-4003-b2f6-aed755002109)
+![image](https://github.com/user-attachments/assets/114c3f04-063e-4da6-aaa5-718fb564964a)
+
