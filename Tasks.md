@@ -25,6 +25,9 @@ How to view detailed information about dishes, including description, allergens,
 ### Task: [Add a Review](https://github.com/TheGrizF/s25-Iron/wiki/How-to-add-a-review)
 How to leave a detailed review of a dish.
 
+### Task: [View Reviewed Dishes](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-your-reviewed-dishes)
+How to view the users' previously reviewed dishes.
+
 ### Task: [Save a Dish](https://github.com/TheGrizF/s25-Iron/wiki/How-to-save-a-dish)
 How to save a dish to view again later.
 
