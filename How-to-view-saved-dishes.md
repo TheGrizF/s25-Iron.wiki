@@ -1,4 +1,3 @@
-In Progress
 **Authors:** Grant Fitch
 
 This task describes how users can access and browse their list of saved dishes.  Saved dishes are bookmarked by users within the app and provide an easy way to mark favorite or interesting dishes to view again later.
