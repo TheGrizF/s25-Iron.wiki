@@ -10,6 +10,15 @@ Account creation page that collects the users information and beings the process
 ## Interface: [Profile Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Profile-Page)
 Information about the primary user such as name, email, reviews made, and dishes saved.
 
+## Interface: [Taste Profile Wizard](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Taste-Profile-Wizard)
+Multi-step process with questions to determine user's taste profile.
+
+## Interface: [Saved Dishes Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Saved-Dishes)
+Displays bookmarked and saved dishes
+
+## Interface: [Reviewed Dishes Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Reviewed-Dishes)
+Displays all the reviewes that have been personally left by the user.
+
 ## Interface: [Daily Dish Feed](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Daily-Dish-Feed)
 Updates about dishes, restaurants, and followed users.
 
