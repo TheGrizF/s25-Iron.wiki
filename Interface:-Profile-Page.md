@@ -13,8 +13,8 @@ The Profile Page is the initial landing page for users after they log in.  It al
 ![image](https://github.com/user-attachments/assets/e781ba76-7272-4798-85c3-69d17478ee6e)
 
 - **Navigation Buttons**: The following set of buttons bring you to pages that display corresponding information
-  - **Your Reviewed Dishes**: Revisit your favorite dishes by seeing the reviews you've left in the past.
-  - **Saved Dishes**: This button redirects you to the [Saved Dishes Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Saved-Dishes) to see the dishes marked as favorites or to try in the future.
+  - **Your Reviewed Dishes**: Redirects you to the [Reviewed Dishes Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Reviewed-Dishes) to revisit your favorite dishes by seeing the reviews you've left in the past.
+  - **Saved Dishes**: Redirects you to the [Saved Dishes Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Saved-Dishes) to see the dishes marked as favorites or to try in the future.
   - **View TasteBuds**: Redirects you to the [TasteBuds Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-TasteBuds) to view users you currently follow or find new friends.
   - **My Taste Profile**: Allows you to resume building your taste profile, as well as edit the profile you've already created.
   - **Logout**: Sign out of the TasteBuddies application and return to the [Welcome Page](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Welcome-page)
