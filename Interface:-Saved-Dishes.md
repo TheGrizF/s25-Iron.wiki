@@ -1,4 +1,4 @@
-**Author:** Grant Fitch
+**Authors:** Grant Fitch
 
 ---
 ## Purpose
