@@ -72,4 +72,4 @@ This page is navigated to from the [dish details](https://github.com/TheGrizF/s2
 ![image](https://github.com/user-attachments/assets/00e61c09-dead-4eb3-8f5e-0cb5b28dbefb)
 
 ## Related pages
-- [How to add a review](https://github.com/TheGrizF/s25-Iron/wiki/How-to-add-a-review))
+- [How to add a review](https://github.com/TheGrizF/s25-Iron/wiki/How-to-add-a-review)
