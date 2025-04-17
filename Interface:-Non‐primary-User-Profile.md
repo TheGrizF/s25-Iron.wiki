@@ -39,7 +39,7 @@ This page can also be accessed from interacting with a users name or icon in the
 
 ## Full interface image:
 
-[Full Interface](https://github.com/user-attachments/assets/0babc65b-fca3-456a-87ee-58decee228ed)
+![Screenshot](https://github.com/user-attachments/assets/a39d4b3f-e34b-4468-bb03-b5b4d5ef611f)
 
 
 
