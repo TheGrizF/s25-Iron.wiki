@@ -73,3 +73,4 @@ This page is navigated to from the [dish details](https://github.com/TheGrizF/s2
 
 ## Related pages
 - [How to add a review](https://github.com/TheGrizF/s25-Iron/wiki/How-to-add-a-review)
+- [Dish detail](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Dish-Detail)
