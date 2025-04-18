@@ -23,4 +23,6 @@ This process outlines how users can experience group dining by creating a dining
 
 5. Click the Group Restaurant Match button.
 
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/c1a18f5e-9b8f-40f7-94ab-9ac84431197d" />
+
    After the button is clicked, a Restaurant Match Page will be displayed.
