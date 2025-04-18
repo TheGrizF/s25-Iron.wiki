@@ -5,12 +5,16 @@ This process outlines how users can experience group dining by creating a dining
 ---
 
 ## Steps:
-1. Navigate to the TasteBuddies Welcome Page 
+1. Navigate to the TasteBuddies [Welcome Page](https://github.com/TheGrizF/s25-Iron/wiki//Interface:-Welcome-page).
+
+![Welcome Screen](https://github.com/user-attachments/assets/0e0135d7-c5fd-421b-bdd8-2b3ed9efb92a)
 
 
-2. Create a TasteBuddies Account
+2. Select the "Create One!" hyperlink at the bottom to create a new account.
 
-3. Navigate to the TasteBuds Page.
+3. Once logged in, click on the bottom right on the TasteBuds section.
+
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/e29e0e73-d169-4e81-a3c9-437de73ee85c" />
 
 4. Select a button next to a user in the Buddies Section of the TasteBuds Page.
 
