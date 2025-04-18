@@ -18,6 +18,9 @@ This process outlines how users can experience group dining by creating a dining
 
 4. Select a button next to a user in the Buddies Section of the TasteBuds Page.
 
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/94cdf48e-5c97-44bf-b7dd-79ebd7c78c16" />
+
+
 5. Click the Group Restaurant Match button.
 
    After the button is clicked, a Restaurant Match Page will be displayed.
