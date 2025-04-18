@@ -26,3 +26,7 @@ This process outlines how users can experience group dining by creating a dining
 <img width="300" alt="image title" src="https://github.com/user-attachments/assets/c1a18f5e-9b8f-40f7-94ab-9ac84431197d" />
 
    After the button is clicked, a Restaurant Match Page will be displayed.
+
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/120f8a92-ed9b-40b9-b386-7b45f15b8324" />
+
+
