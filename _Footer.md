@@ -1,3 +1,3 @@
-Authors: Ashley Barasebwa
+**Authors:** Ashley Barasebwa
 
 This process outlines how 
