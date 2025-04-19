@@ -1,4 +1,4 @@
-**Authors**: Colette
+**Authors**: Colette Woods
 ***
 ## Purpose
 The Dishes page shows you a list of restaurants in the area, which are arranged by closest taste match by default.
