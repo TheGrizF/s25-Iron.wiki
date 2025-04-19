@@ -56,4 +56,4 @@ Overall it contains:
 
 
 ## Full Interface Image
-![image](https://github.com/user-attachments/assets/2bb15ae5-e652-410c-9132-920eaecbc1f9)
+<img src="https://github.com/user-attachments/assets/2bb15ae5-e652-410c-9132-920eaecbc1f9" alt="bookmark icon" width="250">
