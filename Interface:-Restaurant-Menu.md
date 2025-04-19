@@ -32,5 +32,6 @@ To access this page, go to the [Restaurants](https://github.com/TheGrizF/s25-Iro
 
 ## Full Interface Image:
 
-![Screenshot 2025-04-19 154256](https://github.com/user-attachments/assets/ef910e02-0edf-431c-9cfb-cea8ade90071)
+![image](https://github.com/user-attachments/assets/7c97ef2f-5369-4ff0-94b9-a33a9deb1df0)
+
 
