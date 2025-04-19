@@ -68,8 +68,7 @@ Overall, the page contains:
 This page is navigated to from the [dish details](https://github.com/TheGrizF/s25-Iron/wiki/Interface:-Dish-Detail) page when you click the '[write a review](https://github.com/TheGrizF/s25-Iron/wiki/How-to-add-a-review)' button.
 
 ## Full Interface Image
-
-![image](https://github.com/user-attachments/assets/00e61c09-dead-4eb3-8f5e-0cb5b28dbefb)
+<img src="https://github.com/user-attachments/assets/00e61c09-dead-4eb3-8f5e-0cb5b28dbefb" alt="dish review" width="250">
 
 ## Related pages
 - [How to add a review](https://github.com/TheGrizF/s25-Iron/wiki/How-to-add-a-review)
