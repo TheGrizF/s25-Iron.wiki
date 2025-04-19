@@ -12,7 +12,7 @@ The Restaurant Menu page is where the restaurants full menu can be viewed. This 
 ![Screenshot 2025-04-19 154112](https://github.com/user-attachments/assets/43b09fba-bab0-404c-9cc8-4c8864d33b1f)
 
 
-- Dish name
+- Dish names
 
 ![Screenshot 2025-04-19 154239](https://github.com/user-attachments/assets/91a6b822-5156-4ec0-8e7e-d5c47fa05d76)
 
