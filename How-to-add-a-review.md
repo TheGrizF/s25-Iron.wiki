@@ -1,3 +1,5 @@
+**Authors:** Benjamin Nissley 
+
 # How to add a dish review
 
 ### Step 1 - Select a dish to review
