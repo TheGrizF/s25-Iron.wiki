@@ -1,12 +1,28 @@
 **Authors:** Nathanael Donald
 ### WORK IN PROGRESS
 ---
-
 ## Purpose
-The daily Dish Feed allows users to see everything and anything TasteBuddies has to offer in one place. This includes who recently followed them, recommended dishes, reminders for saved dishes, friend reviews, and recommended restaurants.
+The daily Dish Feed allows users to see recommended dishes, new followers, reminders for saved dishes, and friend reviews in one place.
+
 ---
 ## Layout
-The page displays a vertically scrolling list of cards for each possible item.  Each card includes:
+The page starts with a hot on the grill section that STUFF
+
+The page displays a vertically scrolling list of cards for each possible card.  
+The recommended dish card includes:
+
+
+The friend review card includes:
+
+
+The recommended restaurant card includes:
+
+
+The saved dish card includes:
+
+
+The new follower card includes:
+The picture and name of the follower that links to [their page] (
 
 ---
 
