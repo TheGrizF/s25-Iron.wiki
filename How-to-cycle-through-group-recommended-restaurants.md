@@ -1,4 +1,4 @@
-** Author:** Oronde Brown
+**Author:** Oronde Brown
 
 This task describes how users can cycle through the different restaurants and view how compatible each one is with the dining group.
 
