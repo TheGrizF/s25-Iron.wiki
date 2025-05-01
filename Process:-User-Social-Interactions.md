@@ -11,4 +11,6 @@ This process outlines how users can partake in social interactions through the D
 
 2. Select the "Create One!" hyperlink at the bottom to create a new account.
 
-3. Once logged in, click on the bottom right on the TasteBuds section.
+3. Once logged in, click on the bottom right on the Daily Dish section.
+
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/3b0fd93d-3c13-4291-bc27-f6b09729e8b2" />
