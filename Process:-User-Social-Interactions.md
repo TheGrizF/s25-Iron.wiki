@@ -14,3 +14,17 @@ This process outlines how users can partake in social interactions through the D
 3. Once logged in, click on the bottom right on the Daily Dish section.
 
 <img width="300" alt="image title" src="https://github.com/user-attachments/assets/3b0fd93d-3c13-4291-bc27-f6b09729e8b2" />
+
+
+4. Click on "Featured Dishes" picture to view reviews on a restaurant, or to even write a review.
+
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/45224c45-03f9-416b-b368-a74364a405fd" />
+
+
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/b4aef60c-ff6b-4bd9-9259-1a47fd8be56f" />
+
+
+<img width="300" alt="image title" src="https://github.com/user-attachments/assets/58273fe4-5647-40c5-a189-ad2aab8c1fb6" />
+
+
+
