@@ -1,4 +1,5 @@
 **Authors:** Nathanael Donald
+
 ---
 ## Purpose
 The daily Dish Feed allows users to see recommended dishes, new followers, reminders for saved dishes, live updates, and friend reviews in one place.
@@ -48,6 +49,7 @@ The new follower card includes:
 * Follow back button
 
 ![image](https://github.com/user-attachments/assets/0ad05c32-7091-47f9-9a87-cb0fbc4f1eea)
+
 ---
 ## Navigation
 - This page is accessed through the "Daily Dish" button on the navigation bar.
