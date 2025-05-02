@@ -31,7 +31,7 @@ The live updates card includes:
 * Who posted it
 * Live update content
 
-![image](https://github.com/user-attachments/assets/ea3ebe94-a139-432c-9b0b-df2f09c7c248)
+![image](https://github.com/user-attachments/assets/0f679b54-0e9a-4e98-b94c-540c28558f6d)
 
 The saved dish card includes:
 * When it was saved 
