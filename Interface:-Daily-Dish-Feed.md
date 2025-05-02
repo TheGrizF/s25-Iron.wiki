@@ -1,5 +1,4 @@
 **Authors:** Nathanael Donald
-### WORK IN PROGRESS
 ---
 ## Purpose
 The daily Dish Feed allows users to see recommended dishes, new followers, reminders for saved dishes, and friend reviews in one place.
