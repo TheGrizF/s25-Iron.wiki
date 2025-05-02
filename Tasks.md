@@ -7,7 +7,7 @@ How to create a new TasteBuddies account and Taste Profile using the Registratio
 ### Task: [Log In](https://github.com/TheGrizF/s25-Iron/wiki/How-to-log-in)
 How to log into an existing account through the Welcome Page login form.
 
-### Task: [View and Edit Profile](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-and-edit-personal-user-profile)
+### Task: [View and Edit Profile](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-personal-user-profile)
 How to view the user profile.
 
 ### Task: [Delete Account](https://github.com/TheGrizF/s25-Iron/wiki/How-to-delete-your-user-account)
