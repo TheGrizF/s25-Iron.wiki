@@ -44,7 +44,7 @@
 - [Task Overview](https://github.com/TheGrizF/s25-Iron/wiki/Tasks)
 - [Create an Account](https://github.com/TheGrizF/s25-Iron/wiki/How-to-create-an-account)
 - [Log In](https://github.com/TheGrizF/s25-Iron/wiki/How-to-log-in)
-- [View and Edit Profile](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-personal-user-profile)
+- [View Profile](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-personal-user-profile)
 - [Delete Account](https://github.com/TheGrizF/s25-Iron/wiki/How-to-delete-your-user-account)
 - [View Daily Dish Feed](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-daily-dish-feed)
 - [View Dish Recommendations](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-dishes)
