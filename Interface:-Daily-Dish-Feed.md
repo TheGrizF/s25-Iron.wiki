@@ -55,3 +55,5 @@ The new follower card includes:
 ---
 ## Navigation
 - This page is accessed through the "Daily Dish" button on the navigation bar.
+![image](https://github.com/user-attachments/assets/af4cef80-f383-4221-8baf-b6fdf4ae8853)
+
