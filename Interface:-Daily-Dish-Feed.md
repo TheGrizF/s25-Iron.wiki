@@ -2,27 +2,40 @@
 ### WORK IN PROGRESS
 ---
 ## Purpose
-The daily Dish Feed allows users to see recommended dishes, new followers, reminders for saved dishes, and friend reviews in one place.
+The daily Dish Feed allows users to see recommended dishes, new followers, reminders for saved dishes, live updates, and friend reviews in one place.
 
 ---
 ## Layout
-The page starts with a hot on the grill section that STUFF
+The page starts with a hot on the grill section that contains a carousel
 
 The page displays a vertically scrolling list of cards for each possible card.  
 The recommended dish card includes:
-
+* Name of the dish
+* Link to the dish
+* Picture of the dish
+* Match percent
+* A random review
 
 The friend review card includes:
+* Friend's thumbnail
+* Star rating
+* Review content
 
-
-The recommended restaurant card includes:
-
+The live updates card includes:
+* Time posted
+* Who posted it
+* Live update content
 
 The saved dish card includes:
-
+* When it was saved 
+* Dish details
+* Image of dish
 
 The new follower card includes:
-The picture and name of the follower that links to [their page] (
+* Thumbnail of the follower
+* Name of follower and link to their page
+* Mark as seen button
+* Follow back button
 
 ---
 
