@@ -6,7 +6,7 @@ The daily Dish Feed allows users to see recommended dishes, new followers, remin
 
 ---
 ## Layout
-The page starts with a hot on the grill section that contains a carousel
+The page starts with a hot on the grill section that contains a carousel of featured dishes that restaurants would like the user to see.
 
 The page displays a vertically scrolling list of cards for each possible card.  
 The recommended dish card includes:
