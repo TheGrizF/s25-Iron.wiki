@@ -17,9 +17,6 @@ The recommended dish card includes:
 * Match percent
 * A random review
 
-
-
-
 ![image](https://github.com/user-attachments/assets/c1a70d89-3114-43f0-ac85-f51041dec697)
 
 The friend review card includes:
