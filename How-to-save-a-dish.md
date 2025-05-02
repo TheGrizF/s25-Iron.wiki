@@ -11,3 +11,5 @@
 
 ![image](https://github.com/user-attachments/assets/114c3f04-063e-4da6-aaa5-718fb564964a)
 
+### Alternatively - Navigate to the [dish details page](https://github.com/TheGrizF/s25-Iron/wiki/How-to-view-dish-details). and click the flag outline on the bottom
+![image](https://github.com/user-attachments/assets/b33817c6-e94e-4ac9-80bf-78f1e328855f)
